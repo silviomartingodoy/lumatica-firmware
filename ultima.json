@@ -1,8 +1,8 @@
 {
-  "version": "2.5.2",
-  "archivo": "firmware/lumatica-2.5.2.bin",
-  "bytes": 603124,
-  "sha256": "7f5d7bc77306bbea44d59925610c8edb4418a0ca99d88cbc5923a627ea2f23fe",
+  "version": "2.5.5",
+  "archivo": "firmware/lumatica-2.5.5.bin",
+  "bytes": 609252,
+  "sha256": "e0e0832f838d585d62ab319739cf7f61dbafe02709415529592671a6df90a9a9",
   "fecha": "2026-12-09",
-  "notas": "Arreglo: abrir Horarios con los horarios activos reiniciaba la lámpara. Información muestra la pila libre mínima."
+  "notas": "Horas en 24 h, zona horaria por país, días marcados bien visibles y arreglos en Horarios, Lámpara y Configuración."
 }
