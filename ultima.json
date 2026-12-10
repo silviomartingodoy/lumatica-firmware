@@ -1,8 +1,8 @@
 {
-  "version": "2.5.1",
-  "archivo": "firmware/lumatica-2.5.1.bin",
-  "bytes": 614228,
-  "sha256": "6c24ba8ea71eecd2ca915362ee4fedc468196b32de93b72d281ccc46fb16af79",
+  "version": "2.5.2",
+  "archivo": "firmware/lumatica-2.5.2.bin",
+  "bytes": 603124,
+  "sha256": "7f5d7bc77306bbea44d59925610c8edb4418a0ca99d88cbc5923a627ea2f23fe",
   "fecha": "2026-12-09",
-  "notas": "Horarios: el próximo cambio se muestra como «hoy 20:00 se apaga»"
+  "notas": "Arreglo: abrir Horarios con los horarios activos reiniciaba la lámpara. Información muestra la pila libre mínima."
 }
