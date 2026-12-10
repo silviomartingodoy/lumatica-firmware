@@ -1,8 +1,8 @@
 {
-  "version": "2.5.0",
-  "archivo": "firmware/lumatica-2.5.0.bin",
-  "bytes": 614052,
-  "sha256": "977a5e19247848e8c30116d52813adc3194df416fe7fea3c04e5fc0529b3f158",
+  "version": "2.5.1",
+  "archivo": "firmware/lumatica-2.5.1.bin",
+  "bytes": 614228,
+  "sha256": "6c24ba8ea71eecd2ca915362ee4fedc468196b32de93b72d281ccc46fb16af79",
   "fecha": "2026-12-09",
-  "notas": "Primera versión publicada: actualización con un clic desde Información, horarios sin reloj e interfaz para PC"
+  "notas": "Horarios: el próximo cambio se muestra como «hoy 20:00 se apaga»"
 }
