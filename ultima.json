@@ -1,8 +1,9 @@
 {
-  "version": "2.5.5",
-  "archivo": "firmware/lumatica-2.5.5.bin",
-  "bytes": 609252,
-  "sha256": "e0e0832f838d585d62ab319739cf7f61dbafe02709415529592671a6df90a9a9",
-  "fecha": "2026-12-09",
-  "notas": "Horas en 24 h, zona horaria por país, días marcados bien visibles y arreglos en Horarios, Lámpara y Configuración."
+  "placa": "d1_mini",
+  "version": "3.5.1",
+  "archivo": "firmware/lumatica-3.5.1.bin",
+  "bytes": 725460,
+  "sha256": "dd75200a19704f38ce9500c1107f151e1743d3fcae036310d7e4ff4a253e2b8c",
+  "fecha": "2026-12-21",
+  "notas": "Controles remotos IR y RF: se aprenden botones y sirven en toda la casa. Medición de consumo con gráficos. Horarios con modo normal y Dispositivos agrupados por grupo. Arreglos de memoria y de páginas con el Wi-Fi lento."
 }
