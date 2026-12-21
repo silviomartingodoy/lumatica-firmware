@@ -1,0 +1,9 @@
+{
+  "placa": "c3",
+  "version": "3.5.1",
+  "archivo": "firmware/lumatica-c3-3.5.1.bin",
+  "bytes": 1622704,
+  "sha256": "134ca85643cf964b6acb1a14ed93df65fcd81803311a8599ea09ebfce257f42f",
+  "fecha": "2026-12-21",
+  "notas": "Primera versión para ESP32-C3: grupos, horarios, controles IR y RF, consumo y actualización con un clic."
+}
