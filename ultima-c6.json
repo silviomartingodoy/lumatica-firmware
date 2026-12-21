@@ -1,0 +1,9 @@
+{
+  "placa": "c6",
+  "version": "3.5.1",
+  "archivo": "firmware/lumatica-c6-3.5.1.bin",
+  "bytes": 1640176,
+  "sha256": "ae255c5dc5db40e2d23f5198c6e4829353335688b308c3e288648958152fd9ad",
+  "fecha": "2026-12-21",
+  "notas": "Primera versión para ESP32-C6: grupos, horarios, controles IR y RF, consumo y actualización con un clic."
+}
