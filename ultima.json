@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.9.3",
-  "archivo": "firmware/lumatica-3.9.3.bin",
-  "bytes": 777668,
-  "sha256": "77fc748fcf5e4961b1ae6e9a9850fa9f6b957eefaf83c7661f07cc946ca9fc0d",
+  "version": "3.9.4",
+  "archivo": "firmware/lumatica-3.9.4.bin",
+  "bytes": 777540,
+  "sha256": "5f72e19530e75969d86a079fa6271ed04920c49b8c1d0b3035d3fe8862945a44",
   "fecha": "2026-12-27",
-  "notas": "La instalación muestra cada paso (descarga, instalación, reinicio) y espera a que el equipo vuelva: avisa si quedó actualizado, si volvió con la versión anterior o si no volvió."
+  "notas": "Grupos tiene su propia entrada en el menú y el menú de la PC ya no repite las opciones de Ajustes."
 }
