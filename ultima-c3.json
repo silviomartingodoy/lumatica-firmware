@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.12.0",
-  "archivo": "firmware/lumatica-c3-3.12.0.bin",
-  "bytes": 1714832,
-  "sha256": "9380ffaf535365be5e1128936c14c0dfd99c0fd9f76473227eb28aba252e5a82",
+  "version": "3.13.0",
+  "archivo": "firmware/lumatica-c3-3.13.0.bin",
+  "bytes": 1713104,
+  "sha256": "cc9bb107c6a6ff1c1cf0b36e377a1eb9160585315de767c9e7a8bc5d2c6a2f05",
   "fecha": "2026-12-27",
-  "notas": "Pregunta «Aplicar ahora / Desde la próxima vez» al cambiar un horario que está corriendo; «Usar horarios» del grupo; un equipo sin reloj sigue al grupo. Al actualizar se borran los horarios guardados: hay que volver a cargarlos."
+  "notas": "Menú ordenado: Ajustes en tres partes, Apariencia, atajos Editar en Casa, Consumo de toda la casa, Programar nombra a quién afecta, zona de peligro única y menú lateral en lista en PC. Firmware más chico."
 }
