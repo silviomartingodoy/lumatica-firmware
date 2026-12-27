@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.10.0",
-  "archivo": "firmware/lumatica-c6-3.10.0.bin",
-  "bytes": 1716176,
-  "sha256": "c744543dcb52698ef8cf761732eb895567a33b23131fa9f67f0edc15cc4c75e4",
+  "version": "3.11.0",
+  "archivo": "firmware/lumatica-c6-3.11.0.bin",
+  "bytes": 1731728,
+  "sha256": "d65ca2a1b706b87339125621dd66f15cd38dbf0c3c017300aa4aacee9bc1bdbb",
   "fecha": "2026-12-27",
-  "notas": "Me voy y Llegué: casa ausente, los sensores no prenden luces hasta que volvés"
+  "notas": "Simulación de presencia: en Programar, las luces se prenden y apagan como si hubiera alguien en casa"
 }
