@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.11.1",
-  "archivo": "firmware/lumatica-c6-3.11.1.bin",
-  "bytes": 1731744,
-  "sha256": "289ec4302e5f69c790717a43e49fa35da0149e87a220134a124ea5185237c1ee",
+  "version": "3.12.0",
+  "archivo": "firmware/lumatica-c6-3.12.0.bin",
+  "bytes": 1742672,
+  "sha256": "b84e6f1d75ea519f56cb2c32c47f9b21412dac9760675d6c94436927738d44f2",
   "fecha": "2026-12-27",
-  "notas": "Las escenas vuelven a verse en Casa"
+  "notas": "Pregunta «Aplicar ahora / Desde la próxima vez» al cambiar un horario que está corriendo; «Usar horarios» del grupo; un equipo sin reloj sigue al grupo. Al actualizar se borran los horarios guardados: hay que volver a cargarlos."
 }
