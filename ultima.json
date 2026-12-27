@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.8.1",
-  "archivo": "firmware/lumatica-3.8.1.bin",
-  "bytes": 770772,
-  "sha256": "75b3df82ecf2616237a25a6dea18abec825f2e630dfac1f9a434ac465e6d8cd0",
+  "version": "3.8.2",
+  "archivo": "firmware/lumatica-3.8.2.bin",
+  "bytes": 774436,
+  "sha256": "e7eb12b8a80573d35430015b4dc26c196600287d5f15aa7507fdb203531fa1be",
   "fecha": "2026-12-26",
-  "notas": "Modo técnico en Ajustes: muestra en Casa la IP, la placa, la versión y la señal de cada dispositivo. La IP también aparece siempre en Editar dispositivo."
+  "notas": "Actualizar desde Casa: cada dispositivo se actualiza con un toque, o todos juntos con «Actualizar todas», con barra de progreso y sin abrir otra página."
 }
