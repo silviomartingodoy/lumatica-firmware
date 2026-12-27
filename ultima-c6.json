@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.8.2",
-  "archivo": "firmware/lumatica-c6-3.8.2.bin",
-  "bytes": 1706960,
-  "sha256": "3d31a02e13c4a3b2d14045a44456a7ba8290af68e611ca9b563dbf17a1c2b599",
+  "version": "3.8.3",
+  "archivo": "firmware/lumatica-c6-3.8.3.bin",
+  "bytes": 1706992,
+  "sha256": "95a18ed63a497a1014976ac7d81bdd5c3de5359dc970257fbb7a74bec7791b2a",
   "fecha": "2026-12-26",
-  "notas": "Actualizar desde Casa: cada dispositivo se actualiza con un toque, o todos juntos con «Actualizar todas», con barra de progreso y sin abrir otra página."
+  "notas": "Si una actualización se corta o se traba por la red, ahora avisa y ofrece reintentar en lugar de quedar congelada."
 }
