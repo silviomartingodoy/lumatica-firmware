@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.9",
-  "archivo": "firmware/lumatica-c3-3.9.9.bin",
-  "bytes": 1692992,
-  "sha256": "33447dfbe74bafde69c6baf1dd1e7445ec20bbb0128b7dae85414fd5c0a174d4",
+  "version": "3.10.0",
+  "archivo": "firmware/lumatica-c3-3.10.0.bin",
+  "bytes": 1698176,
+  "sha256": "294a040fee33fb65970e90bb443d89cd6821e3720057329f65d74cbf5f87e668",
   "fecha": "2026-12-27",
-  "notas": "En la PC, el menú es una grilla de dos columnas con ícono y nombre, más angosta: la página gana ancho."
+  "notas": "Me voy y Llegué: casa ausente, los sensores no prenden luces hasta que volvés"
 }
