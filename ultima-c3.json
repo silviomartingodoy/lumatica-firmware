@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.8",
-  "archivo": "firmware/lumatica-c3-3.9.8.bin",
-  "bytes": 1692912,
-  "sha256": "883ddc91add527a2aaaf685b441b081fdd8ccc20248706b683842bfb14d61c70",
+  "version": "3.9.9",
+  "archivo": "firmware/lumatica-c3-3.9.9.bin",
+  "bytes": 1692992,
+  "sha256": "33447dfbe74bafde69c6baf1dd1e7445ec20bbb0128b7dae85414fd5c0a174d4",
   "fecha": "2026-12-27",
-  "notas": "Si los estilos de la página llegan cortados por la red lenta, la página los vuelve a pedir y no queda sin diseño."
+  "notas": "En la PC, el menú es una grilla de dos columnas con ícono y nombre, más angosta: la página gana ancho."
 }
