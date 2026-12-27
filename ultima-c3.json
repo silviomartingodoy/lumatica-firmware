@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.0",
-  "archivo": "firmware/lumatica-c3-3.9.0.bin",
-  "bytes": 1690896,
-  "sha256": "0bcc0abc0097cff1c27f7e3a9e6811f843aa5cb0c59a7ad7a7127dfe9caed0a8",
+  "version": "3.9.1",
+  "archivo": "firmware/lumatica-c3-3.9.1.bin",
+  "bytes": 1691216,
+  "sha256": "f54dc69fe6c4f3acda77e7d1504183961623f53b539a21f157513d3029943814",
   "fecha": "2026-12-26",
-  "notas": "Ajustes ordenado: Actualizaciones con su propia página y un numerito en el menú, Seguridad (contraseña y clave de la casa), Sistema (apariencia y modo técnico) y Este dispositivo con Acerca de y Reiniciar o restaurar."
+  "notas": "Escenas y Programar (antes Horarios) tienen su propia entrada en el menú, y las escenas se activan también desde su página."
 }
