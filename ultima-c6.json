@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.12.0",
-  "archivo": "firmware/lumatica-c6-3.12.0.bin",
-  "bytes": 1742672,
-  "sha256": "b84e6f1d75ea519f56cb2c32c47f9b21412dac9760675d6c94436927738d44f2",
+  "version": "3.13.0",
+  "archivo": "firmware/lumatica-c6-3.13.0.bin",
+  "bytes": 1740912,
+  "sha256": "4aedba1ee77ed569258754ce8c33c856d9346fc0360b5a93f2f8a695239367a7",
   "fecha": "2026-12-27",
-  "notas": "Pregunta «Aplicar ahora / Desde la próxima vez» al cambiar un horario que está corriendo; «Usar horarios» del grupo; un equipo sin reloj sigue al grupo. Al actualizar se borran los horarios guardados: hay que volver a cargarlos."
+  "notas": "Menú ordenado: Ajustes en tres partes, Apariencia, atajos Editar en Casa, Consumo de toda la casa, Programar nombra a quién afecta, zona de peligro única y menú lateral en lista en PC. Firmware más chico."
 }
