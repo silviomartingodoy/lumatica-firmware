@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.8.1",
-  "archivo": "firmware/lumatica-c3-3.8.1.bin",
-  "bytes": 1683728,
-  "sha256": "32187f035c58b3389b2c6479d9be3d69148bf57c7822e00dfae4316c321fc90d",
+  "version": "3.8.2",
+  "archivo": "firmware/lumatica-c3-3.8.2.bin",
+  "bytes": 1689232,
+  "sha256": "99dd1473358d82468ce14d1ca96fb19d0bb1530ec3d4160fe8a4fa2ab10f8caa",
   "fecha": "2026-12-26",
-  "notas": "Modo técnico en Ajustes: muestra en Casa la IP, la placa, la versión y la señal de cada dispositivo. La IP también aparece siempre en Editar dispositivo."
+  "notas": "Actualizar desde Casa: cada dispositivo se actualiza con un toque, o todos juntos con «Actualizar todas», con barra de progreso y sin abrir otra página."
 }
