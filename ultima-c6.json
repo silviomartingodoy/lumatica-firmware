@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.9.2",
-  "archivo": "firmware/lumatica-c6-3.9.2.bin",
-  "bytes": 1708992,
-  "sha256": "5b295f538372af0d2eb6104a8e544d462be64d5a8e21c255d52c8795252988af",
-  "fecha": "2026-12-26",
-  "notas": "El aviso de versión en Escenas y Actualizaciones ya no queda pegado a la tarjeta de abajo."
+  "version": "3.9.3",
+  "archivo": "firmware/lumatica-c6-3.9.3.bin",
+  "bytes": 1710176,
+  "sha256": "59233ffa187f9fa02fb48a7be243632125fe64db58333c89a4870e8cc51c768f",
+  "fecha": "2026-12-27",
+  "notas": "La instalación muestra cada paso (descarga, instalación, reinicio) y espera a que el equipo vuelva: avisa si quedó actualizado, si volvió con la versión anterior o si no volvió."
 }
