@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.11.1",
-  "archivo": "firmware/lumatica-3.11.1.bin",
-  "bytes": 791108,
-  "sha256": "97090558ab6551da39ef166ce5a91902afcff46b1e34615d9def666919a88b1f",
+  "version": "3.12.0",
+  "archivo": "firmware/lumatica-3.12.0.bin",
+  "bytes": 799652,
+  "sha256": "b4fae5e6555063cee01c56be0df182d744846b70adfb1929c9286c26093da85e",
   "fecha": "2026-12-27",
-  "notas": "Las escenas vuelven a verse en Casa"
+  "notas": "Pregunta «Aplicar ahora / Desde la próxima vez» al cambiar un horario que está corriendo; «Usar horarios» del grupo; un equipo sin reloj sigue al grupo. Al actualizar se borran los horarios guardados: hay que volver a cargarlos."
 }
