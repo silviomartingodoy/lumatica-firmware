@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.9.8",
-  "archivo": "firmware/lumatica-3.9.8.bin",
-  "bytes": 778116,
-  "sha256": "34352b36c29416636d7a7b8c55309ab1709d6cc1dc4332ef0bcc2101dcd6789e",
+  "version": "3.9.9",
+  "archivo": "firmware/lumatica-3.9.9.bin",
+  "bytes": 778196,
+  "sha256": "5c8fd67b97b3dba526781eca78afe3170e1a8ac71e3ed79dddd4301ff03b4537",
   "fecha": "2026-12-27",
-  "notas": "Si los estilos de la página llegan cortados por la red lenta, la página los vuelve a pedir y no queda sin diseño."
+  "notas": "En la PC, el menú es una grilla de dos columnas con ícono y nombre, más angosta: la página gana ancho."
 }
