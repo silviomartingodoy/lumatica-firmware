@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.9.7",
-  "archivo": "firmware/lumatica-c6-3.9.7.bin",
-  "bytes": 1710320,
-  "sha256": "ca28f5fa038551ce5c9272cdd2146d778cf1af48f76384425adca468696b601e",
+  "version": "3.9.8",
+  "archivo": "firmware/lumatica-c6-3.9.8.bin",
+  "bytes": 1710640,
+  "sha256": "ab48e369e03c1776be8bdc5bf886b72ec82ea3bace6e078c2d0e606c42557064",
   "fecha": "2026-12-27",
-  "notas": "Reintentar una actualización funciona, un corte durante la instalación espera a ver si igual se instaló, «Actualizado» queda a la derecha, y las escenas de Casa van dentro de un recuadro."
+  "notas": "Si los estilos de la página llegan cortados por la red lenta, la página los vuelve a pedir y no queda sin diseño."
 }
