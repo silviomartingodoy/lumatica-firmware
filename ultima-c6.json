@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.9.4",
-  "archivo": "firmware/lumatica-c6-3.9.4.bin",
+  "version": "3.9.5",
+  "archivo": "firmware/lumatica-c6-3.9.5.bin",
   "bytes": 1710048,
-  "sha256": "2410a8299c4586a478f36771e05b6f8abcf94e9f195ddc3974702c2b593b1ee9",
+  "sha256": "1728fc812f4207957c4f0aab7cbac700c59ab5bdaa21d4ae32a5bf2e21263947",
   "fecha": "2026-12-27",
-  "notas": "Grupos tiene su propia entrada en el menú y el menú de la PC ya no repite las opciones de Ajustes."
+  "notas": "La lista de Actualizaciones ocupa una columna en la PC, con las novedades al costado."
 }
