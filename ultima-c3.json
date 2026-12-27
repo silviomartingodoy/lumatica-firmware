@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.7",
-  "archivo": "firmware/lumatica-c3-3.9.7.bin",
-  "bytes": 1692592,
-  "sha256": "1f3039eb9c82213512ba892622d837b0fc1462687482815b5d5e780757db6da3",
+  "version": "3.9.8",
+  "archivo": "firmware/lumatica-c3-3.9.8.bin",
+  "bytes": 1692912,
+  "sha256": "883ddc91add527a2aaaf685b441b081fdd8ccc20248706b683842bfb14d61c70",
   "fecha": "2026-12-27",
-  "notas": "Reintentar una actualización funciona, un corte durante la instalación espera a ver si igual se instaló, «Actualizado» queda a la derecha, y las escenas de Casa van dentro de un recuadro."
+  "notas": "Si los estilos de la página llegan cortados por la red lenta, la página los vuelve a pedir y no queda sin diseño."
 }
