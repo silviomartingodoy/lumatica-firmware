@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.9.1",
-  "archivo": "firmware/lumatica-3.9.1.bin",
-  "bytes": 776420,
-  "sha256": "14bf4700d6abb93ce4d6ac5d6b325dd2e82c02786ccc0e281462c9cba8753df4",
+  "version": "3.9.2",
+  "archivo": "firmware/lumatica-3.9.2.bin",
+  "bytes": 776468,
+  "sha256": "07fbe635da53a3c038f6dab795cc4251608b3e12e9cb7bf387ae55301098e4f5",
   "fecha": "2026-12-26",
-  "notas": "Escenas y Programar (antes Horarios) tienen su propia entrada en el menú, y las escenas se activan también desde su página."
+  "notas": "El aviso de versión en Escenas y Actualizaciones ya no queda pegado a la tarjeta de abajo."
 }
