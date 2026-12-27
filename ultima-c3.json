@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.14.1",
-  "archivo": "firmware/lumatica-c3-3.14.1.bin",
-  "bytes": 1714784,
-  "sha256": "c00d1aa0df4f8f170782077a44458861fdd98689f76904309e89b91af4db52e5",
+  "version": "3.14.2",
+  "archivo": "firmware/lumatica-c3-3.14.2.bin",
+  "bytes": 1710304,
+  "sha256": "1aa651960fa3c1eb586f89aed17094f0d58ee0568e6d1daceef738cf829d96c1",
   "fecha": "2026-12-27",
-  "notas": "La ayuda pasa a su propia página en Ajustes › Ayuda; en las pantallas quedan solo dos ⓘ."
+  "notas": "La web ocupa menos lugar: mejor compresión e ícono más liviano. Sin cambios a la vista."
 }
