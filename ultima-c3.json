@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.3",
-  "archivo": "firmware/lumatica-c3-3.9.3.bin",
-  "bytes": 1692464,
-  "sha256": "c07680c9114ba51d6e92008fc3122175780bc08759eb2b7390e91ec34353476b",
+  "version": "3.9.4",
+  "archivo": "firmware/lumatica-c3-3.9.4.bin",
+  "bytes": 1692336,
+  "sha256": "e12c3ed3c036d016cfdfcba63567ff2d955fc64a3bdd176986b3082ef2b87df3",
   "fecha": "2026-12-27",
-  "notas": "La instalación muestra cada paso (descarga, instalación, reinicio) y espera a que el equipo vuelva: avisa si quedó actualizado, si volvió con la versión anterior o si no volvió."
+  "notas": "Grupos tiene su propia entrada en el menú y el menú de la PC ya no repite las opciones de Ajustes."
 }
