@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.14.0",
-  "archivo": "firmware/lumatica-3.14.0.bin",
-  "bytes": 738356,
-  "sha256": "112b60baa5ad337e1e8d76a4ef66478b5371647be93e1fbed06c4184398c0c81",
+  "version": "3.14.1",
+  "archivo": "firmware/lumatica-3.14.1.bin",
+  "bytes": 738900,
+  "sha256": "fcd2fd941f45bd7f3ebea69d5724135f7db112bf3cf7550355d2aed9e3dbe6c2",
   "fecha": "2026-12-27",
-  "notas": "Ayuda ⓘ en cada función: qué hace, cómo se configura y más información en GitHub. La web ocupa menos lugar."
+  "notas": "La ayuda pasa a su propia página en Ajustes › Ayuda; en las pantallas quedan solo dos ⓘ."
 }

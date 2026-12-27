@@ -1,7 +1,7 @@
 # Ayuda de Lumatica
 
 Qué hace cada función de la página de tus dispositivos y cómo se configura. Es la versión larga de
-la ayuda que se abre con el botón **ⓘ** en cada función (esa versión corta está guardada en el
+la ayuda de **Ajustes › Ayuda** y de los botones **ⓘ** (esa versión corta está guardada en el
 dispositivo y anda sin Internet).
 
 **Casa:** [Manual y Detección](#modos) · [Escenas](#escenas) · [Apagar todo](#apagartodo) ·
