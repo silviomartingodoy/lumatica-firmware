@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.13.0",
-  "archivo": "firmware/lumatica-c3-3.13.0.bin",
+  "version": "3.13.1",
+  "archivo": "firmware/lumatica-c3-3.13.1.bin",
   "bytes": 1713104,
-  "sha256": "cc9bb107c6a6ff1c1cf0b36e377a1eb9160585315de767c9e7a8bc5d2c6a2f05",
+  "sha256": "da70dce87f65ef99c39e896ec5d12e64b32933df7660edb835e3612f5a759a10",
   "fecha": "2026-12-27",
-  "notas": "Menú ordenado: Ajustes en tres partes, Apariencia, atajos Editar en Casa, Consumo de toda la casa, Programar nombra a quién afecta, zona de peligro única y menú lateral en lista en PC. Firmware más chico."
+  "notas": "Corrige la 3.13.0, que se instalaba bien pero informaba 3.12.0. Mismo contenido: menú ordenado, Consumo de toda la casa y firmware más chico."
 }
