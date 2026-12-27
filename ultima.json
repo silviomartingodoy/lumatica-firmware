@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.11.0",
-  "archivo": "firmware/lumatica-3.11.0.bin",
-  "bytes": 791092,
-  "sha256": "1c94afd5605eb3b7642a30b7817380b22f2720ca5eecc26769328c69d01a847c",
+  "version": "3.11.1",
+  "archivo": "firmware/lumatica-3.11.1.bin",
+  "bytes": 791108,
+  "sha256": "97090558ab6551da39ef166ce5a91902afcff46b1e34615d9def666919a88b1f",
   "fecha": "2026-12-27",
-  "notas": "Simulación de presencia: en Programar, las luces se prenden y apagan como si hubiera alguien en casa"
+  "notas": "Las escenas vuelven a verse en Casa"
 }
