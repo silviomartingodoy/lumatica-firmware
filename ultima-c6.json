@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.5.1",
-  "archivo": "firmware/lumatica-c6-3.5.1.bin",
-  "bytes": 1640176,
-  "sha256": "ae255c5dc5db40e2d23f5198c6e4829353335688b308c3e288648958152fd9ad",
-  "fecha": "2026-12-21",
-  "notas": "Primera versión para ESP32-C6: grupos, horarios, controles IR y RF, consumo y actualización con un clic."
+  "version": "3.8.0",
+  "archivo": "firmware/lumatica-c6-3.8.0.bin",
+  "bytes": 1700608,
+  "sha256": "76a65ba02e4b694242228bc2f6218debedc7f6c91234f794be3a7445dbbaf2df",
+  "fecha": "2026-12-26",
+  "notas": "Escenas y Apagar todo desde Casa, un solo precio del kWh para toda la casa, tema claro u oscuro, y aviso cuando hay actualizaciones."
 }

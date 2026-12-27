@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.5.1",
-  "archivo": "firmware/lumatica-c3-3.5.1.bin",
-  "bytes": 1622704,
-  "sha256": "134ca85643cf964b6acb1a14ed93df65fcd81803311a8599ea09ebfce257f42f",
-  "fecha": "2026-12-21",
-  "notas": "Primera versión para ESP32-C3: grupos, horarios, controles IR y RF, consumo y actualización con un clic."
+  "version": "3.8.0",
+  "archivo": "firmware/lumatica-c3-3.8.0.bin",
+  "bytes": 1682864,
+  "sha256": "7e19d1ef94fc64e92178429eed742703e082fee05af8d1b123c954dc6073a6fd",
+  "fecha": "2026-12-26",
+  "notas": "Escenas y Apagar todo desde Casa, un solo precio del kWh para toda la casa, tema claro u oscuro, y aviso cuando hay actualizaciones."
 }

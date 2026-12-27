@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.5.1",
-  "archivo": "firmware/lumatica-3.5.1.bin",
-  "bytes": 725460,
-  "sha256": "dd75200a19704f38ce9500c1107f151e1743d3fcae036310d7e4ff4a253e2b8c",
-  "fecha": "2026-12-21",
-  "notas": "Controles remotos IR y RF: se aprenden botones y sirven en toda la casa. Medición de consumo con gráficos. Horarios con modo normal y Dispositivos agrupados por grupo. Arreglos de memoria y de páginas con el Wi-Fi lento."
+  "version": "3.8.0",
+  "archivo": "firmware/lumatica-3.8.0.bin",
+  "bytes": 769908,
+  "sha256": "f8d47d16c6a081979ae3d005516ad87c7405169ee476f3925f1663dec39be5ae",
+  "fecha": "2026-12-26",
+  "notas": "Escenas y Apagar todo desde Casa, un solo precio del kWh para toda la casa, tema claro u oscuro, y aviso cuando hay actualizaciones."
 }
