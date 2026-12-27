@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.10.0",
-  "archivo": "firmware/lumatica-3.10.0.bin",
-  "bytes": 781668,
-  "sha256": "d6850f52ef40f72c4adf0d8692e3954a0d81e7bf715d31ebec48ca7b296fa043",
+  "version": "3.11.0",
+  "archivo": "firmware/lumatica-3.11.0.bin",
+  "bytes": 791092,
+  "sha256": "1c94afd5605eb3b7642a30b7817380b22f2720ca5eecc26769328c69d01a847c",
   "fecha": "2026-12-27",
-  "notas": "Me voy y Llegué: casa ausente, los sensores no prenden luces hasta que volvés"
+  "notas": "Simulación de presencia: en Programar, las luces se prenden y apagan como si hubiera alguien en casa"
 }
