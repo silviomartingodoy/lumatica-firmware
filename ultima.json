@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.13.0",
-  "archivo": "firmware/lumatica-3.13.0.bin",
+  "version": "3.13.1",
+  "archivo": "firmware/lumatica-3.13.1.bin",
   "bytes": 737236,
-  "sha256": "5ca3bd0b5139458951f1ebad6cfa56d29d947c19d233220937584579ddf5d263",
+  "sha256": "10a221e2da94ee5c1d3aea6a03cebcc543492dec588e4da3e9643a48005fe470",
   "fecha": "2026-12-27",
-  "notas": "Menú ordenado: Ajustes en tres partes, Apariencia, atajos Editar en Casa, Consumo de toda la casa, Programar nombra a quién afecta, zona de peligro única y menú lateral en lista en PC. Firmware más chico."
+  "notas": "Corrige la 3.13.0, que se instalaba bien pero informaba 3.12.0. Mismo contenido: menú ordenado, Consumo de toda la casa y firmware más chico."
 }
