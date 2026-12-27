@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.14.1",
-  "archivo": "firmware/lumatica-c6-3.14.1.bin",
-  "bytes": 1742592,
-  "sha256": "07df5dc08c8fa9557f5a46cba024ac9abcfa07df23d00af599b579dd603efe33",
+  "version": "3.14.2",
+  "archivo": "firmware/lumatica-c6-3.14.2.bin",
+  "bytes": 1738096,
+  "sha256": "08489e1e145ade7de33c6a25cba38b42d74424fc41a87cd7607b6bc3915b258a",
   "fecha": "2026-12-27",
-  "notas": "La ayuda pasa a su propia página en Ajustes › Ayuda; en las pantallas quedan solo dos ⓘ."
+  "notas": "La web ocupa menos lugar: mejor compresión e ícono más liviano. Sin cambios a la vista."
 }
