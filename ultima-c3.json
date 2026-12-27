@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.4",
-  "archivo": "firmware/lumatica-c3-3.9.4.bin",
+  "version": "3.9.5",
+  "archivo": "firmware/lumatica-c3-3.9.5.bin",
   "bytes": 1692336,
-  "sha256": "e12c3ed3c036d016cfdfcba63567ff2d955fc64a3bdd176986b3082ef2b87df3",
+  "sha256": "2908f8057ed9efc81547f5538090697d48e8c408fa6f184908a762608cec78be",
   "fecha": "2026-12-27",
-  "notas": "Grupos tiene su propia entrada en el menú y el menú de la PC ya no repite las opciones de Ajustes."
+  "notas": "La lista de Actualizaciones ocupa una columna en la PC, con las novedades al costado."
 }
