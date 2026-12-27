@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.2",
-  "archivo": "firmware/lumatica-c3-3.9.2.bin",
-  "bytes": 1691264,
-  "sha256": "d7df3cbb7f71aa8345c7c65b9bd2253e7b1d9766b379eeb9b9723223ff677356",
-  "fecha": "2026-12-26",
-  "notas": "El aviso de versión en Escenas y Actualizaciones ya no queda pegado a la tarjeta de abajo."
+  "version": "3.9.3",
+  "archivo": "firmware/lumatica-c3-3.9.3.bin",
+  "bytes": 1692464,
+  "sha256": "c07680c9114ba51d6e92008fc3122175780bc08759eb2b7390e91ec34353476b",
+  "fecha": "2026-12-27",
+  "notas": "La instalación muestra cada paso (descarga, instalación, reinicio) y espera a que el equipo vuelva: avisa si quedó actualizado, si volvió con la versión anterior o si no volvió."
 }
