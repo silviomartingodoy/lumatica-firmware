@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.9.5",
-  "archivo": "firmware/lumatica-3.9.5.bin",
-  "bytes": 777540,
-  "sha256": "a6a02d4b9fc75f644fb5911018c7fef0b665be590375ddb67831b2ee054c7efe",
+  "version": "3.9.7",
+  "archivo": "firmware/lumatica-3.9.7.bin",
+  "bytes": 777812,
+  "sha256": "1322b20f0fef06d2dc442cfc78cbbd6ea2bad4dbcfb0b22188b898879239296f",
   "fecha": "2026-12-27",
-  "notas": "La lista de Actualizaciones ocupa una columna en la PC, con las novedades al costado."
+  "notas": "Reintentar una actualización funciona, un corte durante la instalación espera a ver si igual se instaló, «Actualizado» queda a la derecha, y las escenas de Casa van dentro de un recuadro."
 }
