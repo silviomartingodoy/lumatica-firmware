@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.9.2",
-  "archivo": "firmware/lumatica-3.9.2.bin",
-  "bytes": 776468,
-  "sha256": "07fbe635da53a3c038f6dab795cc4251608b3e12e9cb7bf387ae55301098e4f5",
-  "fecha": "2026-12-26",
-  "notas": "El aviso de versión en Escenas y Actualizaciones ya no queda pegado a la tarjeta de abajo."
+  "version": "3.9.3",
+  "archivo": "firmware/lumatica-3.9.3.bin",
+  "bytes": 777668,
+  "sha256": "77fc748fcf5e4961b1ae6e9a9850fa9f6b957eefaf83c7661f07cc946ca9fc0d",
+  "fecha": "2026-12-27",
+  "notas": "La instalación muestra cada paso (descarga, instalación, reinicio) y espera a que el equipo vuelva: avisa si quedó actualizado, si volvió con la versión anterior o si no volvió."
 }
