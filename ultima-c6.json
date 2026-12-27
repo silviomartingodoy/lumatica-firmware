@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.9.3",
-  "archivo": "firmware/lumatica-c6-3.9.3.bin",
-  "bytes": 1710176,
-  "sha256": "59233ffa187f9fa02fb48a7be243632125fe64db58333c89a4870e8cc51c768f",
+  "version": "3.9.4",
+  "archivo": "firmware/lumatica-c6-3.9.4.bin",
+  "bytes": 1710048,
+  "sha256": "2410a8299c4586a478f36771e05b6f8abcf94e9f195ddc3974702c2b593b1ee9",
   "fecha": "2026-12-27",
-  "notas": "La instalación muestra cada paso (descarga, instalación, reinicio) y espera a que el equipo vuelva: avisa si quedó actualizado, si volvió con la versión anterior o si no volvió."
+  "notas": "Grupos tiene su propia entrada en el menú y el menú de la PC ya no repite las opciones de Ajustes."
 }
