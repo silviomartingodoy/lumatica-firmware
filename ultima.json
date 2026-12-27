@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.8.3",
-  "archivo": "firmware/lumatica-3.8.3.bin",
-  "bytes": 774468,
-  "sha256": "761d94ced61b643b29c66e8850b988b36502997f906f10c544777ed55eda3749",
+  "version": "3.9.0",
+  "archivo": "firmware/lumatica-3.9.0.bin",
+  "bytes": 776084,
+  "sha256": "4f05fe2c96f36f83662cb241e81e3af61afc8f3e6e57c97afe19d05d86b83cd3",
   "fecha": "2026-12-26",
-  "notas": "Si una actualización se corta o se traba por la red, ahora avisa y ofrece reintentar en lugar de quedar congelada."
+  "notas": "Ajustes ordenado: Actualizaciones con su propia página y un numerito en el menú, Seguridad (contraseña y clave de la casa), Sistema (apariencia y modo técnico) y Este dispositivo con Acerca de y Reiniciar o restaurar."
 }
