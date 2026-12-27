@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.10.0",
-  "archivo": "firmware/lumatica-c3-3.10.0.bin",
-  "bytes": 1698176,
-  "sha256": "294a040fee33fb65970e90bb443d89cd6821e3720057329f65d74cbf5f87e668",
+  "version": "3.11.0",
+  "archivo": "firmware/lumatica-c3-3.11.0.bin",
+  "bytes": 1704192,
+  "sha256": "f8770f0dce6ea9bbfb4fc2ff6cee4b5754adfdc267b593e2792f96d18229a6aa",
   "fecha": "2026-12-27",
-  "notas": "Me voy y Llegué: casa ausente, los sensores no prenden luces hasta que volvés"
+  "notas": "Simulación de presencia: en Programar, las luces se prenden y apagan como si hubiera alguien en casa"
 }
