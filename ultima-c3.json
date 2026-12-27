@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.14.0",
-  "archivo": "firmware/lumatica-c3-3.14.0.bin",
-  "bytes": 1714256,
-  "sha256": "9050c32d8724a56aa0c2f88e6982bb3b2d908528733ee15e2aed16a9f577f26f",
+  "version": "3.14.1",
+  "archivo": "firmware/lumatica-c3-3.14.1.bin",
+  "bytes": 1714784,
+  "sha256": "c00d1aa0df4f8f170782077a44458861fdd98689f76904309e89b91af4db52e5",
   "fecha": "2026-12-27",
-  "notas": "Ayuda ⓘ en cada función: qué hace, cómo se configura y más información en GitHub. La web ocupa menos lugar."
+  "notas": "La ayuda pasa a su propia página en Ajustes › Ayuda; en las pantallas quedan solo dos ⓘ."
 }
