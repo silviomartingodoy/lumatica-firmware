@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.13.1",
-  "archivo": "firmware/lumatica-c6-3.13.1.bin",
-  "bytes": 1740912,
-  "sha256": "fbab29f3640fb330506774bed32c2fd3227782215907fbdcd2217f273bf44c3d",
+  "version": "3.14.0",
+  "archivo": "firmware/lumatica-c6-3.14.0.bin",
+  "bytes": 1742064,
+  "sha256": "88307ceacb8d947dae364bce2c58b68ea3cb8e3eb23c53f530de0d1de90704ff",
   "fecha": "2026-12-27",
-  "notas": "Corrige la 3.13.0, que se instalaba bien pero informaba 3.12.0. Mismo contenido: menú ordenado, Consumo de toda la casa y firmware más chico."
+  "notas": "Ayuda ⓘ en cada función: qué hace, cómo se configura y más información en GitHub. La web ocupa menos lugar."
 }
