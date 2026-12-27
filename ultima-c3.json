@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.1",
-  "archivo": "firmware/lumatica-c3-3.9.1.bin",
-  "bytes": 1691216,
-  "sha256": "f54dc69fe6c4f3acda77e7d1504183961623f53b539a21f157513d3029943814",
+  "version": "3.9.2",
+  "archivo": "firmware/lumatica-c3-3.9.2.bin",
+  "bytes": 1691264,
+  "sha256": "d7df3cbb7f71aa8345c7c65b9bd2253e7b1d9766b379eeb9b9723223ff677356",
   "fecha": "2026-12-26",
-  "notas": "Escenas y Programar (antes Horarios) tienen su propia entrada en el menú, y las escenas se activan también desde su página."
+  "notas": "El aviso de versión en Escenas y Actualizaciones ya no queda pegado a la tarjeta de abajo."
 }
