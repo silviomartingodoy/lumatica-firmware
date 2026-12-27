@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.9.0",
-  "archivo": "firmware/lumatica-c6-3.9.0.bin",
-  "bytes": 1708624,
-  "sha256": "339320e6d0b3340d629b5b1b8f7e022a01808dfbfbc32b85de026142ce209df3",
+  "version": "3.9.1",
+  "archivo": "firmware/lumatica-c6-3.9.1.bin",
+  "bytes": 1708944,
+  "sha256": "cd434f42f99bbc820934ebeca807c3be6b011a03ea5b30e40f5f1e43a3414e4a",
   "fecha": "2026-12-26",
-  "notas": "Ajustes ordenado: Actualizaciones con su propia página y un numerito en el menú, Seguridad (contraseña y clave de la casa), Sistema (apariencia y modo técnico) y Este dispositivo con Acerca de y Reiniciar o restaurar."
+  "notas": "Escenas y Programar (antes Horarios) tienen su propia entrada en el menú, y las escenas se activan también desde su página."
 }
