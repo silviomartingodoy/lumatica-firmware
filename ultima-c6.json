@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.8.1",
-  "archivo": "firmware/lumatica-c6-3.8.1.bin",
-  "bytes": 1701472,
-  "sha256": "2f74e57a1b1246c048dcf2e8488bcd3cdec709499973f379b4d3b5f42aa9bb5f",
+  "version": "3.8.2",
+  "archivo": "firmware/lumatica-c6-3.8.2.bin",
+  "bytes": 1706960,
+  "sha256": "3d31a02e13c4a3b2d14045a44456a7ba8290af68e611ca9b563dbf17a1c2b599",
   "fecha": "2026-12-26",
-  "notas": "Modo técnico en Ajustes: muestra en Casa la IP, la placa, la versión y la señal de cada dispositivo. La IP también aparece siempre en Editar dispositivo."
+  "notas": "Actualizar desde Casa: cada dispositivo se actualiza con un toque, o todos juntos con «Actualizar todas», con barra de progreso y sin abrir otra página."
 }
