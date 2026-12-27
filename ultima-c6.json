@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.14.0",
-  "archivo": "firmware/lumatica-c6-3.14.0.bin",
-  "bytes": 1742064,
-  "sha256": "88307ceacb8d947dae364bce2c58b68ea3cb8e3eb23c53f530de0d1de90704ff",
+  "version": "3.14.1",
+  "archivo": "firmware/lumatica-c6-3.14.1.bin",
+  "bytes": 1742592,
+  "sha256": "07df5dc08c8fa9557f5a46cba024ac9abcfa07df23d00af599b579dd603efe33",
   "fecha": "2026-12-27",
-  "notas": "Ayuda ⓘ en cada función: qué hace, cómo se configura y más información en GitHub. La web ocupa menos lugar."
+  "notas": "La ayuda pasa a su propia página en Ajustes › Ayuda; en las pantallas quedan solo dos ⓘ."
 }
