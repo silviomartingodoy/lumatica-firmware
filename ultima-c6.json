@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.9.5",
-  "archivo": "firmware/lumatica-c6-3.9.5.bin",
-  "bytes": 1710048,
-  "sha256": "1728fc812f4207957c4f0aab7cbac700c59ab5bdaa21d4ae32a5bf2e21263947",
+  "version": "3.9.7",
+  "archivo": "firmware/lumatica-c6-3.9.7.bin",
+  "bytes": 1710320,
+  "sha256": "ca28f5fa038551ce5c9272cdd2146d778cf1af48f76384425adca468696b601e",
   "fecha": "2026-12-27",
-  "notas": "La lista de Actualizaciones ocupa una columna en la PC, con las novedades al costado."
+  "notas": "Reintentar una actualización funciona, un corte durante la instalación espera a ver si igual se instaló, «Actualizado» queda a la derecha, y las escenas de Casa van dentro de un recuadro."
 }
