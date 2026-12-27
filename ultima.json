@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.12.0",
-  "archivo": "firmware/lumatica-3.12.0.bin",
-  "bytes": 799652,
-  "sha256": "b4fae5e6555063cee01c56be0df182d744846b70adfb1929c9286c26093da85e",
+  "version": "3.13.0",
+  "archivo": "firmware/lumatica-3.13.0.bin",
+  "bytes": 737236,
+  "sha256": "5ca3bd0b5139458951f1ebad6cfa56d29d947c19d233220937584579ddf5d263",
   "fecha": "2026-12-27",
-  "notas": "Pregunta «Aplicar ahora / Desde la próxima vez» al cambiar un horario que está corriendo; «Usar horarios» del grupo; un equipo sin reloj sigue al grupo. Al actualizar se borran los horarios guardados: hay que volver a cargarlos."
+  "notas": "Menú ordenado: Ajustes en tres partes, Apariencia, atajos Editar en Casa, Consumo de toda la casa, Programar nombra a quién afecta, zona de peligro única y menú lateral en lista en PC. Firmware más chico."
 }
