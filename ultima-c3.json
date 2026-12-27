@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.13.1",
-  "archivo": "firmware/lumatica-c3-3.13.1.bin",
-  "bytes": 1713104,
-  "sha256": "da70dce87f65ef99c39e896ec5d12e64b32933df7660edb835e3612f5a759a10",
+  "version": "3.14.0",
+  "archivo": "firmware/lumatica-c3-3.14.0.bin",
+  "bytes": 1714256,
+  "sha256": "9050c32d8724a56aa0c2f88e6982bb3b2d908528733ee15e2aed16a9f577f26f",
   "fecha": "2026-12-27",
-  "notas": "Corrige la 3.13.0, que se instalaba bien pero informaba 3.12.0. Mismo contenido: menú ordenado, Consumo de toda la casa y firmware más chico."
+  "notas": "Ayuda ⓘ en cada función: qué hace, cómo se configura y más información en GitHub. La web ocupa menos lugar."
 }
