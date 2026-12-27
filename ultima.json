@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.9.0",
-  "archivo": "firmware/lumatica-3.9.0.bin",
-  "bytes": 776084,
-  "sha256": "4f05fe2c96f36f83662cb241e81e3af61afc8f3e6e57c97afe19d05d86b83cd3",
+  "version": "3.9.1",
+  "archivo": "firmware/lumatica-3.9.1.bin",
+  "bytes": 776420,
+  "sha256": "14bf4700d6abb93ce4d6ac5d6b325dd2e82c02786ccc0e281462c9cba8753df4",
   "fecha": "2026-12-26",
-  "notas": "Ajustes ordenado: Actualizaciones con su propia página y un numerito en el menú, Seguridad (contraseña y clave de la casa), Sistema (apariencia y modo técnico) y Este dispositivo con Acerca de y Reiniciar o restaurar."
+  "notas": "Escenas y Programar (antes Horarios) tienen su propia entrada en el menú, y las escenas se activan también desde su página."
 }
