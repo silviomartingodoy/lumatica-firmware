@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.8.0",
-  "archivo": "firmware/lumatica-3.8.0.bin",
-  "bytes": 769908,
-  "sha256": "f8d47d16c6a081979ae3d005516ad87c7405169ee476f3925f1663dec39be5ae",
+  "version": "3.8.1",
+  "archivo": "firmware/lumatica-3.8.1.bin",
+  "bytes": 770772,
+  "sha256": "75b3df82ecf2616237a25a6dea18abec825f2e630dfac1f9a434ac465e6d8cd0",
   "fecha": "2026-12-26",
-  "notas": "Escenas y Apagar todo desde Casa, un solo precio del kWh para toda la casa, tema claro u oscuro, y aviso cuando hay actualizaciones."
+  "notas": "Modo técnico en Ajustes: muestra en Casa la IP, la placa, la versión y la señal de cada dispositivo. La IP también aparece siempre en Editar dispositivo."
 }

@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.8.0",
-  "archivo": "firmware/lumatica-c6-3.8.0.bin",
-  "bytes": 1700608,
-  "sha256": "76a65ba02e4b694242228bc2f6218debedc7f6c91234f794be3a7445dbbaf2df",
+  "version": "3.8.1",
+  "archivo": "firmware/lumatica-c6-3.8.1.bin",
+  "bytes": 1701472,
+  "sha256": "2f74e57a1b1246c048dcf2e8488bcd3cdec709499973f379b4d3b5f42aa9bb5f",
   "fecha": "2026-12-26",
-  "notas": "Escenas y Apagar todo desde Casa, un solo precio del kWh para toda la casa, tema claro u oscuro, y aviso cuando hay actualizaciones."
+  "notas": "Modo técnico en Ajustes: muestra en Casa la IP, la placa, la versión y la señal de cada dispositivo. La IP también aparece siempre en Editar dispositivo."
 }

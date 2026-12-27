@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.8.0",
-  "archivo": "firmware/lumatica-c3-3.8.0.bin",
-  "bytes": 1682864,
-  "sha256": "7e19d1ef94fc64e92178429eed742703e082fee05af8d1b123c954dc6073a6fd",
+  "version": "3.8.1",
+  "archivo": "firmware/lumatica-c3-3.8.1.bin",
+  "bytes": 1683728,
+  "sha256": "32187f035c58b3389b2c6479d9be3d69148bf57c7822e00dfae4316c321fc90d",
   "fecha": "2026-12-26",
-  "notas": "Escenas y Apagar todo desde Casa, un solo precio del kWh para toda la casa, tema claro u oscuro, y aviso cuando hay actualizaciones."
+  "notas": "Modo técnico en Ajustes: muestra en Casa la IP, la placa, la versión y la señal de cada dispositivo. La IP también aparece siempre en Editar dispositivo."
 }
