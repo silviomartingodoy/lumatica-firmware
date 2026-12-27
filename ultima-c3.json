@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.8.2",
-  "archivo": "firmware/lumatica-c3-3.8.2.bin",
-  "bytes": 1689232,
-  "sha256": "99dd1473358d82468ce14d1ca96fb19d0bb1530ec3d4160fe8a4fa2ab10f8caa",
+  "version": "3.8.3",
+  "archivo": "firmware/lumatica-c3-3.8.3.bin",
+  "bytes": 1689264,
+  "sha256": "15af09ae5b21baa9e23f222b3a5c2080624974700cd34b8fb76eea9a8da2a681",
   "fecha": "2026-12-26",
-  "notas": "Actualizar desde Casa: cada dispositivo se actualiza con un toque, o todos juntos con «Actualizar todas», con barra de progreso y sin abrir otra página."
+  "notas": "Si una actualización se corta o se traba por la red, ahora avisa y ofrece reintentar en lugar de quedar congelada."
 }
