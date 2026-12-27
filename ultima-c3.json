@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.9.5",
-  "archivo": "firmware/lumatica-c3-3.9.5.bin",
-  "bytes": 1692336,
-  "sha256": "2908f8057ed9efc81547f5538090697d48e8c408fa6f184908a762608cec78be",
+  "version": "3.9.7",
+  "archivo": "firmware/lumatica-c3-3.9.7.bin",
+  "bytes": 1692592,
+  "sha256": "1f3039eb9c82213512ba892622d837b0fc1462687482815b5d5e780757db6da3",
   "fecha": "2026-12-27",
-  "notas": "La lista de Actualizaciones ocupa una columna en la PC, con las novedades al costado."
+  "notas": "Reintentar una actualización funciona, un corte durante la instalación espera a ver si igual se instaló, «Actualizado» queda a la derecha, y las escenas de Casa van dentro de un recuadro."
 }
