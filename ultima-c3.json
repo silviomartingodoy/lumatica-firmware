@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.11.0",
-  "archivo": "firmware/lumatica-c3-3.11.0.bin",
-  "bytes": 1704192,
-  "sha256": "f8770f0dce6ea9bbfb4fc2ff6cee4b5754adfdc267b593e2792f96d18229a6aa",
+  "version": "3.11.1",
+  "archivo": "firmware/lumatica-c3-3.11.1.bin",
+  "bytes": 1704208,
+  "sha256": "efedbdc0961c181a5310169c29019046ea045d3c3a97caaf5c3ace53021727a4",
   "fecha": "2026-12-27",
-  "notas": "Simulación de presencia: en Programar, las luces se prenden y apagan como si hubiera alguien en casa"
+  "notas": "Las escenas vuelven a verse en Casa"
 }
