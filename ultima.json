@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.13.1",
-  "archivo": "firmware/lumatica-3.13.1.bin",
-  "bytes": 737236,
-  "sha256": "10a221e2da94ee5c1d3aea6a03cebcc543492dec588e4da3e9643a48005fe470",
+  "version": "3.14.0",
+  "archivo": "firmware/lumatica-3.14.0.bin",
+  "bytes": 738356,
+  "sha256": "112b60baa5ad337e1e8d76a4ef66478b5371647be93e1fbed06c4184398c0c81",
   "fecha": "2026-12-27",
-  "notas": "Corrige la 3.13.0, que se instalaba bien pero informaba 3.12.0. Mismo contenido: menú ordenado, Consumo de toda la casa y firmware más chico."
+  "notas": "Ayuda ⓘ en cada función: qué hace, cómo se configura y más información en GitHub. La web ocupa menos lugar."
 }
