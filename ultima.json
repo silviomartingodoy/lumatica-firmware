@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.9.7",
-  "archivo": "firmware/lumatica-3.9.7.bin",
-  "bytes": 777812,
-  "sha256": "1322b20f0fef06d2dc442cfc78cbbd6ea2bad4dbcfb0b22188b898879239296f",
+  "version": "3.9.8",
+  "archivo": "firmware/lumatica-3.9.8.bin",
+  "bytes": 778116,
+  "sha256": "34352b36c29416636d7a7b8c55309ab1709d6cc1dc4332ef0bcc2101dcd6789e",
   "fecha": "2026-12-27",
-  "notas": "Reintentar una actualización funciona, un corte durante la instalación espera a ver si igual se instaló, «Actualizado» queda a la derecha, y las escenas de Casa van dentro de un recuadro."
+  "notas": "Si los estilos de la página llegan cortados por la red lenta, la página los vuelve a pedir y no queda sin diseño."
 }
