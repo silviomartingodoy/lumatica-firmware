@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.8.3",
-  "archivo": "firmware/lumatica-c3-3.8.3.bin",
-  "bytes": 1689264,
-  "sha256": "15af09ae5b21baa9e23f222b3a5c2080624974700cd34b8fb76eea9a8da2a681",
+  "version": "3.9.0",
+  "archivo": "firmware/lumatica-c3-3.9.0.bin",
+  "bytes": 1690896,
+  "sha256": "0bcc0abc0097cff1c27f7e3a9e6811f843aa5cb0c59a7ad7a7127dfe9caed0a8",
   "fecha": "2026-12-26",
-  "notas": "Si una actualización se corta o se traba por la red, ahora avisa y ofrece reintentar en lugar de quedar congelada."
+  "notas": "Ajustes ordenado: Actualizaciones con su propia página y un numerito en el menú, Seguridad (contraseña y clave de la casa), Sistema (apariencia y modo técnico) y Este dispositivo con Acerca de y Reiniciar o restaurar."
 }
