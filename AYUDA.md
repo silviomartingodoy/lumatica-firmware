@@ -20,6 +20,7 @@ dispositivo y anda sin Internet).
 **La casa:** [Actualizaciones](#actualizaciones) · [Instalar desde un archivo](#archivo) ·
 [Usuario y contraseña](#acceso) · [Clave de la casa](#clavecasa)
 **Este navegador:** [Tema](#tema) · [Modo técnico](#tecnico)
+**Placas:** [C6 con pantalla](#c6pantalla)
 
 ---
 
@@ -351,6 +352,7 @@ a uno. Si la versión nueva no arranca, vuelve con la anterior.
 
 **Qué hace.** Para el servicio técnico: instala en este dispositivo un firmware *.bin* firmado por
 Lumatica, sin usar Internet. Un archivo sin firma se rechaza.
+Tiene que ser el archivo de esta placa: el de otra placa se rechaza, y un *.bin.gz* tampoco se acepta.
 
 **Cómo se configura.** Aparece con el [Modo técnico](#tecnico) activo. En **Ajustes ›
 Actualizaciones**, elegí el archivo y tocá **Instalar archivo**.
@@ -390,3 +392,19 @@ dispositivo.
 del dispositivo y la instalación desde un archivo.
 
 **Cómo se configura.** En **Ajustes › Apariencia**. Se guarda en este navegador, no en el dispositivo.
+
+<a id="c6pantalla"></a>
+## C6 con pantalla
+
+**Qué hace.** La ESP32-C6-LCD-1.47 muestra en su pantalla la casa, los datos de esta lámpara y un aviso
+cuando un dispositivo queda sin conexión. No lleva los LEDs de estado del frente: lo que indicaban se
+ve en la pantalla. No pongas una tarjeta microSD en la ranura: usa los mismos pines que el reloj y el
+medidor.
+
+**Cómo se usa.**
+
+- **SW1:** un toque prende y apaga la luz; sostenido 3 segundos cambia entre Manual y Detección. Igual que
+  en las otras placas.
+- **SW2, un toque:** cambia de pantalla (la casa o esta lámpara). En el aviso, lo oculta.
+- **SW2, tres toques:** abre la [red propia](#ap) durante 10 minutos.
+- **SW2 sostenido:** a los 10 segundos la pantalla pide soltar y vuelve a fábrica.

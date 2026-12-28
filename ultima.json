@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.15.0",
-  "archivo": "firmware/lumatica-3.15.0.bin",
-  "bytes": 736820,
-  "sha256": "4e95878e0244a4c76dc98d5066ec76bc625598c58a56c0a47dfb44f5b7ed4717",
-  "fecha": "2026-12-27",
-  "notas": "Apagar y prender la llave de luz 3 veces seguidas abre la red propia del equipo por 10 minutos (para lámparas altas). Si la página no termina de cargar, se recarga sola."
+  "version": "3.16.0",
+  "archivo": "firmware/lumatica-3.16.0.bin",
+  "bytes": 737988,
+  "sha256": "f5cbd0f07d3f5f0ba89a7f753860b5b4e717f77a3c1d5b0d130c9d77c2f371ff",
+  "fecha": "2026-12-28",
+  "notas": "Nueva placa: ESP32-C6 con pantalla (resumen de la casa). Ninguna placa instala firmware de otra placa. Mejoras menores."
 }
