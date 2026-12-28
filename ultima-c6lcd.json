@@ -1,9 +1,9 @@
 {
   "placa": "c6lcd",
-  "version": "3.16.1",
-  "archivo": "firmware/lumatica-c6lcd-3.16.1.bin",
-  "bytes": 1880352,
-  "sha256": "06c11170a450bf39fe20dcb51bb6149bd34369fda10e7a5f68097e17366523ee",
+  "version": "3.16.2",
+  "archivo": "firmware/lumatica-c6lcd-3.16.2.bin",
+  "bytes": 1882784,
+  "sha256": "d98f88798c7bc3d444bcd8a17762a650aa7c2d042d21fca633c33d9b7d80d2be",
   "fecha": "2026-12-28",
-  "notas": "Al actualizar, la luz queda como estaba (antes arrancaba apagada)."
+  "notas": "C6 con pantalla: muestra el nombre de la lámpara, los avisos con nombres enteros y el porcentaje al actualizar."
 }
