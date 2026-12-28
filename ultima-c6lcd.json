@@ -1,0 +1,9 @@
+{
+  "placa": "c6lcd",
+  "version": "3.16.0",
+  "archivo": "firmware/lumatica-c6lcd-3.16.0.bin",
+  "bytes": 1880432,
+  "sha256": "2fc2df083deeead6f4818245f9777af02c03536e6c6b893078db5674777b0c81",
+  "fecha": "2026-12-28",
+  "notas": "Nueva placa: ESP32-C6 con pantalla (resumen de la casa). Ninguna placa instala firmware de otra placa. Mejoras menores."
+}
