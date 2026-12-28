@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.14.2",
-  "archivo": "firmware/lumatica-c3-3.14.2.bin",
+  "version": "3.14.3",
+  "archivo": "firmware/lumatica-c3-3.14.3.bin",
   "bytes": 1710304,
-  "sha256": "1aa651960fa3c1eb586f89aed17094f0d58ee0568e6d1daceef738cf829d96c1",
+  "sha256": "2ca8e4ca1d9cedabbfcec6ccfa591e2227079acb8592514ee7bd96ca7067b0f8",
   "fecha": "2026-12-27",
-  "notas": "La web ocupa menos lugar: mejor compresión e ícono más liviano. Sin cambios a la vista."
+  "notas": "El ⓘ de ayuda queda centrado con el texto."
 }
