@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.16.2",
-  "archivo": "firmware/lumatica-c3-3.16.2.bin",
+  "version": "3.16.3",
+  "archivo": "firmware/lumatica-c3-3.16.3.bin",
   "bytes": 1715584,
-  "sha256": "48d40772d6a5f44ffa70696e5e5f8d9853e8a9079bc6216f771b008b73f95f21",
+  "sha256": "2790932ca57c98e2a9cdac7bd1b043dc968a73399cc6857a50791b9f571a526b",
   "fecha": "2026-12-28",
-  "notas": "C6 con pantalla: muestra el nombre de la lámpara, los avisos con nombres enteros y el porcentaje al actualizar."
+  "notas": "C6 con pantalla: el botón BOOT de la placa hace lo mismo que SW2."
 }
