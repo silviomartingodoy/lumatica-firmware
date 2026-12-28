@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.16.1",
-  "archivo": "firmware/lumatica-3.16.1.bin",
+  "version": "3.16.2",
+  "archivo": "firmware/lumatica-3.16.2.bin",
   "bytes": 737924,
-  "sha256": "d2afcee9494c7e24bc7290a46fa548350e8edd0372762f25271f5069702a15bf",
+  "sha256": "41b5da0d32b7d5550ad063d96c6750e7027e5bdd3b84587264edd6a3f8f889b7",
   "fecha": "2026-12-28",
-  "notas": "Al actualizar, la luz queda como estaba (antes arrancaba apagada)."
+  "notas": "C6 con pantalla: muestra el nombre de la lámpara, los avisos con nombres enteros y el porcentaje al actualizar."
 }
