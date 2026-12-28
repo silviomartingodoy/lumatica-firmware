@@ -306,7 +306,9 @@ completá la IP, la máscara, la puerta de enlace y el DNS de tu red.
 
 **Qué hace.** Si el dispositivo no puede conectarse al Wi-Fi, a los 30 segundos abre su propia red para
 que puedas entrar y arreglarlo. También se abre durante 10 minutos con tres toques en el botón SW2 de
-la placa.
+la placa o, si la lámpara queda alta y no llegás al botón, si apagás y prendés la llave de luz 3 veces
+seguidas (menos de 5 s prendida cada vez). Los reinicios por actualización o desde **Reiniciar** no
+cuentan, y nunca se borra nada: solo se abre la red.
 
 **Cómo se configura.** Conectá el celular a esa red con su clave y abrí 192.168.4.1. Para cambiar la
 clave, escribila en **Ajustes › Red Wi-Fi › Punto de acceso propio** (8 caracteres o más) y tocá

@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.14.3",
-  "archivo": "firmware/lumatica-3.14.3.bin",
-  "bytes": 734372,
-  "sha256": "98eb0863a843b6f420cdb02c2c201db7708d7c4e5eccd909ad066b21abe8bd7e",
+  "version": "3.15.0",
+  "archivo": "firmware/lumatica-3.15.0.bin",
+  "bytes": 736820,
+  "sha256": "4e95878e0244a4c76dc98d5066ec76bc625598c58a56c0a47dfb44f5b7ed4717",
   "fecha": "2026-12-27",
-  "notas": "El ⓘ de ayuda queda centrado con el texto."
+  "notas": "Apagar y prender la llave de luz 3 veces seguidas abre la red propia del equipo por 10 minutos (para lámparas altas). Si la página no termina de cargar, se recarga sola."
 }
