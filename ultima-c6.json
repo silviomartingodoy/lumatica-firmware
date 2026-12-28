@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.14.2",
-  "archivo": "firmware/lumatica-c6-3.14.2.bin",
+  "version": "3.14.3",
+  "archivo": "firmware/lumatica-c6-3.14.3.bin",
   "bytes": 1738096,
-  "sha256": "08489e1e145ade7de33c6a25cba38b42d74424fc41a87cd7607b6bc3915b258a",
+  "sha256": "1b3c50df00e969aecc40963511d07285d3a14ada129ff792c44bc2c44b940c81",
   "fecha": "2026-12-27",
-  "notas": "La web ocupa menos lugar: mejor compresión e ícono más liviano. Sin cambios a la vista."
+  "notas": "El ⓘ de ayuda queda centrado con el texto."
 }
