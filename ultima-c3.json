@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.16.0",
-  "archivo": "firmware/lumatica-c3-3.16.0.bin",
-  "bytes": 1715680,
-  "sha256": "a2da24721b90434b8532c7c19091c9fcf17afa7ffeb91d2b06e9619e88d7e8bf",
+  "version": "3.16.1",
+  "archivo": "firmware/lumatica-c3-3.16.1.bin",
+  "bytes": 1715584,
+  "sha256": "a68a66e808e7208a4574eeba9c2dc14cfcb6b4a1b5cdb51ebc8cd6f442e799bc",
   "fecha": "2026-12-28",
-  "notas": "Nueva placa: ESP32-C6 con pantalla (resumen de la casa). Ninguna placa instala firmware de otra placa. Mejoras menores."
+  "notas": "Al actualizar, la luz queda como estaba (antes arrancaba apagada)."
 }
