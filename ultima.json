@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.14.2",
-  "archivo": "firmware/lumatica-3.14.2.bin",
+  "version": "3.14.3",
+  "archivo": "firmware/lumatica-3.14.3.bin",
   "bytes": 734372,
-  "sha256": "9d5343c3d1b26cf13e45a1cf7491abc9a16ab822084c493b613e948dbdd5e234",
+  "sha256": "98eb0863a843b6f420cdb02c2c201db7708d7c4e5eccd909ad066b21abe8bd7e",
   "fecha": "2026-12-27",
-  "notas": "La web ocupa menos lugar: mejor compresión e ícono más liviano. Sin cambios a la vista."
+  "notas": "El ⓘ de ayuda queda centrado con el texto."
 }
