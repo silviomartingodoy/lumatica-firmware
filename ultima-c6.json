@@ -1,9 +1,9 @@
 {
   "placa": "c6",
-  "version": "3.14.3",
-  "archivo": "firmware/lumatica-c6-3.14.3.bin",
-  "bytes": 1738096,
-  "sha256": "1b3c50df00e969aecc40963511d07285d3a14ada129ff792c44bc2c44b940c81",
+  "version": "3.15.0",
+  "archivo": "firmware/lumatica-c6-3.15.0.bin",
+  "bytes": 1741184,
+  "sha256": "eeb973dae994e4cb4e83647300e5e2d4e22e7324fe24ea974dc7f565a09d8707",
   "fecha": "2026-12-27",
-  "notas": "El ⓘ de ayuda queda centrado con el texto."
+  "notas": "Apagar y prender la llave de luz 3 veces seguidas abre la red propia del equipo por 10 minutos (para lámparas altas). Si la página no termina de cargar, se recarga sola."
 }
