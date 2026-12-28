@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.16.0",
-  "archivo": "firmware/lumatica-3.16.0.bin",
-  "bytes": 737988,
-  "sha256": "f5cbd0f07d3f5f0ba89a7f753860b5b4e717f77a3c1d5b0d130c9d77c2f371ff",
+  "version": "3.16.1",
+  "archivo": "firmware/lumatica-3.16.1.bin",
+  "bytes": 737924,
+  "sha256": "d2afcee9494c7e24bc7290a46fa548350e8edd0372762f25271f5069702a15bf",
   "fecha": "2026-12-28",
-  "notas": "Nueva placa: ESP32-C6 con pantalla (resumen de la casa). Ninguna placa instala firmware de otra placa. Mejoras menores."
+  "notas": "Al actualizar, la luz queda como estaba (antes arrancaba apagada)."
 }

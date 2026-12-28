@@ -344,8 +344,8 @@ aprendido también termina «Me voy» (ver [Me voy y Llegué](#mevoy)).
 placa. Para consultarla, el celular o la PC necesita Internet; el dispositivo no.
 
 **Cómo se configura.** En **Ajustes › Actualizaciones**, tocá **Actualizar** en cada uno o **Actualizar
-todas**. Cada dispositivo se apaga mientras se actualiza y vuelve solo en un minuto; se actualizan de
-a uno. Si la versión nueva no arranca, vuelve con la anterior.
+todas**. Cada dispositivo se reinicia solo en un minuto con la luz como estaba (al reiniciar parpadea un
+instante); se actualizan de a uno. Si la versión nueva no arranca, vuelve con la anterior.
 
 <a id="archivo"></a>
 ## Instalar desde un archivo
