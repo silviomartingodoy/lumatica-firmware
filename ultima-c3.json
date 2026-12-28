@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.14.3",
-  "archivo": "firmware/lumatica-c3-3.14.3.bin",
-  "bytes": 1710304,
-  "sha256": "2ca8e4ca1d9cedabbfcec6ccfa591e2227079acb8592514ee7bd96ca7067b0f8",
+  "version": "3.15.0",
+  "archivo": "firmware/lumatica-c3-3.15.0.bin",
+  "bytes": 1713360,
+  "sha256": "e73271905385e5a37890fa0d572474cc5f83a00c48a09b1a9d473a50b6f5f14c",
   "fecha": "2026-12-27",
-  "notas": "El ⓘ de ayuda queda centrado con el texto."
+  "notas": "Apagar y prender la llave de luz 3 veces seguidas abre la red propia del equipo por 10 minutos (para lámparas altas). Si la página no termina de cargar, se recarga sola."
 }
