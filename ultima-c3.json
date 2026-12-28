@@ -1,9 +1,9 @@
 {
   "placa": "c3",
-  "version": "3.15.0",
-  "archivo": "firmware/lumatica-c3-3.15.0.bin",
-  "bytes": 1713360,
-  "sha256": "e73271905385e5a37890fa0d572474cc5f83a00c48a09b1a9d473a50b6f5f14c",
-  "fecha": "2026-12-27",
-  "notas": "Apagar y prender la llave de luz 3 veces seguidas abre la red propia del equipo por 10 minutos (para lámparas altas). Si la página no termina de cargar, se recarga sola."
+  "version": "3.16.0",
+  "archivo": "firmware/lumatica-c3-3.16.0.bin",
+  "bytes": 1715680,
+  "sha256": "a2da24721b90434b8532c7c19091c9fcf17afa7ffeb91d2b06e9619e88d7e8bf",
+  "fecha": "2026-12-28",
+  "notas": "Nueva placa: ESP32-C6 con pantalla (resumen de la casa). Ninguna placa instala firmware de otra placa. Mejoras menores."
 }
