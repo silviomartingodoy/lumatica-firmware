@@ -1,9 +1,9 @@
 {
   "placa": "d1_mini",
-  "version": "3.16.2",
-  "archivo": "firmware/lumatica-3.16.2.bin",
+  "version": "3.16.3",
+  "archivo": "firmware/lumatica-3.16.3.bin",
   "bytes": 737924,
-  "sha256": "41b5da0d32b7d5550ad063d96c6750e7027e5bdd3b84587264edd6a3f8f889b7",
+  "sha256": "30108b1ebc0deb9bcc15afdb26b797b6f87609c03b6d7944c85cfc308f32b33c",
   "fecha": "2026-12-28",
-  "notas": "C6 con pantalla: muestra el nombre de la lámpara, los avisos con nombres enteros y el porcentaje al actualizar."
+  "notas": "C6 con pantalla: el botón BOOT de la placa hace lo mismo que SW2."
 }

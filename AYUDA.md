@@ -408,3 +408,4 @@ medidor.
 - **SW2, un toque:** cambia de pantalla (la casa o esta lámpara). En el aviso, lo oculta.
 - **SW2, tres toques:** abre la [red propia](#ap) durante 10 minutos.
 - **SW2 sostenido:** a los 10 segundos la pantalla pide soltar y vuelve a fábrica.
+- **Botón BOOT de la placa:** hace lo mismo que SW2. No lo mantengas apretado al enchufarla: entra en modo de carga por USB (soltalo y volvé a enchufar).
